@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/lorem-ipsum-generator",
+  "branch": "main",
+  "title": "Lorem Ipsum Generator",
+  "description": "Generate any number of lorem ipsum placeholder paragraphs for mockups and layouts, ready to copy.",
+  "accent": "#2b8a3e",
+  "app": "https://sairohitp.github.io/lorem-ipsum-generator/"
+}
